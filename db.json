@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "modelName": "Classic Cut",
+      "imageUrl": "https://i.imgur.com/8pftlwy.png",
+      "description": "Gaya potongan rapi dan timeless dengan sisi yang pendek dan bagian atas sedikit lebih panjang. Cocok untuk tampilan pria elegan dan profesional.",
+      "price": 50000,
+      "rating": 4.7
+    },
+    {
+      "id": 2,
+      "modelName": "Undercut",
+      "imageUrl": "https://i.imgur.com/uHZ3cNc.png",
+      "description": "Potongan dengan sisi yang dicukur tipis dan atas tetap panjang. Gaya tajam, modern, dan maskulin — cocok untuk kamu yang berani tampil beda.",
+      "price": 60000,
+      "rating": 4.9
+    },
+    {
+      "id": 3,
+      "modelName": "Fade",
+      "imageUrl": "https://i.imgur.com/B6vB6Iv.png",
+      "description": "Potongan gradasi halus dari bawah ke atas, memberikan kesan bersih dan stylish. Pilihan tepat untuk look yang fresh dan modern.",
+      "price": 65000,
+      "rating": 4.8
+    },
+    {
+      "id": 4,
+      "modelName": "Buzz Cut",
+      "imageUrl": "https://i.imgur.com/1Ry1tKy.png",
+      "description": "Gaya super pendek yang praktis dan maskulin. Tampil simple tanpa ribet, cocok untuk kamu yang aktif dan ingin selalu tampil rapi.",
+      "price": 40000,
+      "rating": 4.5
+    },
+    {
+      "id": 5,
+      "modelName": "Pompadour",
+      "imageUrl": "https://i.imgur.com/7MOQozz.png",
+      "description": "Volume di atas, rapi di samping. Potongan klasik yang cocok untuk kamu yang ingin tampil elegan dengan sentuhan retro modern.",
+      "price": 55000,
+      "rating": 4.5
+    },
+    {
+      "id": 6,
+      "modelName": "Mullet",
+      "imageUrl": "https://i.imgur.com/9zFkA4H.png",
+      "description": "Pendek di depan, panjang di belakang. Gaya berani penuh karakter yang membangkitkan aura retro dengan sentuhan rebel masa kini.",
+      "price": 70000,
+      "rating": 4.4
+    }
+  ]
+}
